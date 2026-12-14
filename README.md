@@ -2,21 +2,6 @@
 
 # Hi, I'm Bang Yanto 👋
 
-**Post-quantum Ethereum researcher · GenLayer builder · Web3 testnet operator**
-*aka **Yantowid** — building for the quantum-ready Ethereum.*
-
-I work on making Ethereum quantum-ready: formal proofs, gas optimization, and intelligent contracts — and I build launchpads and tooling around it.
-
----
-
-## 🔬 Research — [ethpq.org](https://ethpq.org)
-
-- ✅ **10/10 credited results** on the Ethereum Post-Quantum program
-- 🏆 **3,250 research points** across **12 merged PRs**
-- 🧮 Formal verification in **Lean 4** — `verified-ethereum`, `post-quantum-signatures`
-- ⚡ Gas optimization — `pq-ratchets`, `pq-evm-blueprints`
-- 🎯 Focus: NTT implementations, WOTS+ checksum proofs, SSZ Merkle multiproofs, EIP-6110 deposit intake
-
 ## 🛠️ Projects
 
 | Project | What it is |
