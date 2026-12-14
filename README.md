@@ -12,7 +12,10 @@
 
 ## 📊 GitHub Stats
 
-[![Bang Yanto's GitHub stats](https://github-readme-stats.vercel.app/api?username=koplokoplokoplo&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=D4A017&icon_color=D4A017&text_color=c9d1d9)](https://github.com/koplokoplokoplo) [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=koplokoplokoplo&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=D4A017&text_color=c9d1d9)](https://github.com/koplokoplokoplo)
+<p>
+  <a href="https://github.com/koplokoplokoplo"><img align="top" src="https://github-readme-stats.vercel.app/api?username=koplokoplokoplo&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=D4A017&icon_color=D4A017&text_color=c9d1d9" alt="Bang Yanto's GitHub stats" /></a>
+  <a href="https://github.com/koplokoplokoplo"><img align="top" src="https://github-readme-stats.vercel.app/api/top-langs/?username=koplokoplokoplo&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=D4A017&text_color=c9d1d9" alt="Top languages" /></a>
+</p>
 
 ---
 
