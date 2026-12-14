@@ -16,11 +16,6 @@
 
 [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=koplokoplokoplo&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=D4A017&text_color=c9d1d9)](https://github.com/koplokoplokoplo)
 
-## 📫 Connect
-
-- 𝕏 — [@yantowid1](https://x.com/yantowid1)
-- 🌐 — [Giverun Launchpad](https://givelaunch.vercel.app) · [Jokes Launchpad](https://jokeslaunch.vercel.app)
-
 ---
 
 <p align="center"><i>Quantum is coming. Ethereum will be ready.</i></p>
