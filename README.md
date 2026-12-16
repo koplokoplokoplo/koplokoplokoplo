@@ -7,7 +7,7 @@
 | Project | What it is |
 |---|---|
 | [🚀 **Giverun Launchpad**](https://givelaunch.vercel.app) | Token launchpad built with the Ammora SDK (GIWA Sepolia) |
-| [😂 **Jokes Launchpad v2**](https://jokeslaunch.vercel.app) | Joke-token launchpad on GenLayer Studionet |
+| [😂 **Jokes Launchpad**](https://jokeslaunch.vercel.app) | Joke-token launchpad on GenLayer Studionet |
 | [🔮 **GenLayer Prediction Market Resolver**](https://github.com/koplokoplokoplo/genlayer-prediction-market-resolver) | Intelligent contract that resolves prediction markets on GenLayer |
 
 ## 📊 GitHub Stats
